@@ -28,3 +28,6 @@ Make sure **Python 3** is installed on your computer. Open a terminal or PowerSh
 
 ```bash
 python FitZone.py
+* **Team Leader:** Habibulloxon Ahmedov (@xabibulloxonaxmedov0203-eng)
+* **Team Member:** Islomjon Agzamov (@islomjonagzamov77)
+* **Team Member:** Muhammadali Uktamov (@muhammadali1uktamov-collab)
