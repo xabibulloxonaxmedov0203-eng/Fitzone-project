@@ -25,7 +25,7 @@ FitZone is a simple **Python** console application for managing gym members, mem
 Make sure **Python 3** is installed on your computer. Open a terminal or PowerShell in the project folder and run:
 
 ```bash
-python FitZone.py
+python FitZone (3).py
 ```
 
 Sample trainers, classes, and members are loaded automatically on startup for testing.
