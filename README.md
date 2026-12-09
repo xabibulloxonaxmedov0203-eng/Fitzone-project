@@ -1,5 +1,3 @@
-# Fitzone-project
-PCAD Project Work - Fitzone
 # FitZone — Gym Membership Management System
 
 FitZone is a simple **Python** console application for managing gym members, membership plans, trainers, group classes, and check-ins.
@@ -28,6 +26,12 @@ Make sure **Python 3** is installed on your computer. Open a terminal or PowerSh
 
 ```bash
 python FitZone.py
+```
+
+Sample trainers, classes, and members are loaded automatically on startup for testing.
+
+## Team (PCAD Project Work)
+
 * **Team Leader:** Habibulloxon Ahmedov (@xabibulloxonaxmedov0203-eng)
 * **Team Member:** Islomjon Agzamov (@islomjonagzamov77)
 * **Team Member:** Muhammadali Uktamov (@muhammadali1uktamov-collab)
