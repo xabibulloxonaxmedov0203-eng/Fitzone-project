@@ -16,7 +16,7 @@ Managing a gym manually—tracking member visits, membership durations, discount
 3. Run the application:
 
 ```bash
-python "FitZone (3).py"
+python src/FitZone.py
 ```
 
 *(No external libraries or build steps are required; sample data loads automatically on startup.)*
