@@ -30,7 +30,33 @@ python "FitZone (3).py"
 ### Screenshots
 * **Main Menu:**
   ![Main Menu](image_2026-12-09_22-01-05.png)
-* **Member & Class Management:**
-  ![Member Management](image_2026-12-09_22-01-35.png)
-* **Gym Report:**
-  ![Gym Report](image_2026-12-09_22-06-04.png)
+* **Screenshot 2:**
+  ![Screenshot 2](image_2026-12-09_22-01-35.png)
+* **Screenshot 3:**
+  ![Screenshot 3](image_2026-12-09_22-06-04.png)
+* **Screenshot 4:**
+  ![Screenshot 4](image_2026-12-09_22-06-59.png)
+* **Screenshot 5:**
+  ![Screenshot 5](image_2026-12-09_22-07-26.png)
+* **Screenshot 6:**
+  ![Screenshot 6](image_2026-12-09_22-08-05.png)
+* **Screenshot 7:**
+  ![Screenshot 7](image_2026-12-09_22-08-34.png)
+* **Screenshot 8:**
+  ![Screenshot 8](image_2026-12-09_22-14-42.png)
+* **Screenshot 9:**
+  ![Screenshot 9](image_2026-12-09_22-15-07.png)
+* **Screenshot 10:**
+  ![Screenshot 10](image_2026-12-09_22-15-53.png)
+* **Screenshot 11:**
+  ![Screenshot 11](image_2026-12-09_22-16-14.png)
+* **Screenshot 12:**
+  ![Screenshot 12](image_2026-12-09_22-16-32.png)
+* **Screenshot 13:**
+  ![Screenshot 13](image_2026-12-09_22-16-51.png)
+* **Screenshot 14:**
+  ![Screenshot 14](image_2026-12-09_22-17-12.png)
+* **Screenshot 15:**
+  ![Screenshot 15](image_2026-12-09_22-17-44.png)
+* **Screenshot 16:**
+  ![Screenshot 16](image_2026-12-09_22-18-17.png)
